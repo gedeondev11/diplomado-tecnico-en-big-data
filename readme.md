@@ -1,29 +1,26 @@
-# 📊 Curso de Analista de Datos · Aprende.org
+# 📊 Diplomado Técnico en Big Data · Aprende.org
 
-¡Bienvenido a mi repositorio de estudio! 👋 Aquí guardo mis **apuntes, ejercicios y proyectos** del curso de **Analista de Datos** de [Aprende.org](https://aprende.org), mientras aprendo a convertir datos en información útil. 🚀
+¡Bienvenido a mi repositorio de estudio! 👋 Aquí guardo mis **apuntes, ejercicios y proyectos** del **Diplomado Técnico en Big Data** de [Aprende.org](https://aprende.org). Voy avanzando poco a poco, empezando por la ruta de análisis de datos. 🚀
 
 ## 🎯 Objetivo
-Aprender y documentar todo el proceso del análisis de datos: desde recopilar y limpiar la información 🧹 hasta analizarla 🔍 y presentar conclusiones 📈.
+Aprender y documentar el proceso completo del análisis de datos: recopilar y limpiar 🧹, analizar 🔍, visualizar 📈 y gestionar bases de datos 🗄️.
 
 ## 📂 Contenido
-- 📘 `niveles/`: notas y ejercicios organizados por nivel y lección
+- 📘 `niveles/`: curso **Analista de datos** (notas y ejercicios por nivel y lección)
+- 🎨 `visualizador-big-data/`: curso **Visualizador de Big Data**
+- 🗄️ `administrador-bases-de-datos/`: curso **Administrador de bases de datos**
 - 🗃️ `datasets/`: datos originales (`raw`) y limpios (`clean`)
-- 🧪 `proyectos/`: proyecto final y casos prácticos
+- 🧪 `proyectos/`: proyectos y casos prácticos
 - 🔗 `recursos/`: enlaces y cheatsheets
 - 📖 `glosario.md`: términos clave
 
 ## ✅ Progreso
-| Nivel | Estado |
+| Curso | Estado |
 |-------|--------|
-| 🥇 Nivel 1 | 🚧 En curso |
-| 🥈 Nivel 2 | ⬜ Pendiente |
-| 🥉 Nivel 3 | ⬜ Pendiente |
-| 🏆 Nivel 4 | ⬜ Pendiente |
-
-## 🛠️ Herramientas
-`Excel` · `CSV` · `SQL` · `Python`
+| 📘 Analista de datos | 🚧 En curso |
+| 🎨 Visualizador de Big Data | ⬜ Pendiente |
+| 🗄️ Administrador de bases de datos | ⬜ Pendiente |
+| Otros cursos del diplomado | ⬜ Más adelante |
 
 ## 📝 Nota
-Los apuntes están escritos con mis propias palabras ✍️. El material original del curso pertenece a Aprende.org.
-
-⭐ Si te sirve este repo, ¡déjale una estrella!
+Los apuntes están escritos con mis propias palabras ✍️. El material original pertenece a Aprende.org.
