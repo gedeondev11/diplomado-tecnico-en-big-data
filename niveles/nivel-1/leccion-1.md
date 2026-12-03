@@ -23,4 +23,4 @@ Para ello, se debe tener en cuenta lo siguiente:
 
 Antes de comenzar el análisis, es esencial evaluar qué datos se necesitan y cómo se utilizarán para la solución.
 
-En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista.
+En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista. Además, tener una **responsabilidad analítica** es de suma importancia, ya que da credibilidad al trabajo y al analista.
