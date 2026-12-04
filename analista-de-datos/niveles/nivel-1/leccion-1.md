@@ -23,4 +23,11 @@ Para ello, se debe tener en cuenta lo siguiente:
 
 Antes de comenzar el análisis, es esencial evaluar qué datos se necesitan y cómo se utilizarán para la solución.
 
-En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista. Además, tener una **responsabilidad analítica** es de suma importancia, ya que da credibilidad al trabajo y al analista.
+En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista. Además, tener una **responsabilidad analítica** es de suma importancia, ya que da credibilidad al trabajo y al analista. Con todo esto también se debe tener **recomendaciones accionales**.
+Las recomendaciones accionales son las conclusiones del analisis deben traducirse en recomendaciones claras que guien decisiones del cliente.
+
+**Dividir el problema**
+Desglosar el problema general en partes mas pequenas permite abordar aspectos especificos del analisis.
+
+**Decidir y recomendar**
+Basandose en los hallazgos, el analista debe presentar una recomendacion clara al cliente para tomar decisiones informadas.
