@@ -23,11 +23,25 @@ Para ello, se debe tener en cuenta lo siguiente:
 
 Antes de comenzar el análisis, es esencial evaluar qué datos se necesitan y cómo se utilizarán para la solución.
 
-En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista. Además, tener una **responsabilidad analítica** es de suma importancia, ya que da credibilidad al trabajo y al analista. Con todo esto también se debe tener **recomendaciones accionales**.
-Las recomendaciones accionales son las conclusiones del analisis deben traducirse en recomendaciones claras que guien decisiones del cliente.
+En esta etapa, se debe usar una **metodología** que guíe al cliente y le dé seguridad sobre el trabajo del analista. Además, la **responsabilidad analítica** es de suma importancia, ya que da credibilidad al trabajo y al analista. También se deben formular **recomendaciones accionables**.
+Las recomendaciones accionables son las conclusiones del análisis traducidas en recomendaciones claras que guían las decisiones del cliente.
 
-**Dividir el problema**
-Desglosar el problema general en partes mas pequenas permite abordar aspectos especificos del analisis.
+### Dividir el problema
 
-**Decidir y recomendar**
-Basandose en los hallazgos, el analista debe presentar una recomendacion clara al cliente para tomar decisiones informadas.
+Desglosar el problema general en partes más pequeñas permite abordar aspectos específicos del análisis.
+
+### Decidir y recomendar
+
+Basándose en los hallazgos, el analista debe presentar una recomendación clara al cliente para que pueda tomar decisiones informadas.
+
+### Confidencialidad de la información
+
+Las medidas de confidencialidad definen cómo se debe proteger la información de un proyecto en curso para evitar robos que puedan ponerlo en peligro.
+
+Las medidas que se deben tomar son:
+
+- No usar software pirata.
+- Mantener la confidencialidad de los contactos.
+- Usar dispositivos cifrados.
+- Generar contraseñas alfanuméricas de al menos 8 caracteres.
+- Elaborar contratos con cláusulas de confidencialidad y protección de datos.
